@@ -383,7 +383,7 @@ $result2 = mysqli_query($conn, $sql2);
                 border-radius: 8px !important;
                 border: 1px solid #e0e0e0 !important;
             }
-            
+            /*df*/
             .details-grid {
                 display: grid;
                 grid-template-columns: 1fr 1fr;
